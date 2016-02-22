@@ -2,10 +2,10 @@ Welcome to the HelloKarma wiki!
 
 Setting proxy for npm
 
-##To get proxy set in npm##
+**To get proxy set in npm**
 `npm config get proxy`
 
-##To set proxy with npm##
+**To set proxy with npm**
 
 `npm config set proxy http://proxy.company.com:8080
 npm config set https-proxy http://proxy.company.com:8080`
