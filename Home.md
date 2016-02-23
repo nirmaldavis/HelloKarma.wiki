@@ -62,3 +62,7 @@ Open up your karama.conf.js and add the location of angular.js in to the files a
 node_modules/angular/angular.js
 Add the location for ngMock just below that.
 node_modules/angular-mocks/angular-mocks.js
+
+##Starting karma##
+
+`karma start`
