@@ -12,6 +12,13 @@ npm config set https-proxy http://proxy.company.com:8080`
 
 Reference : http://jjasonclark.com/how-to-setup-node-behind-web-proxy/
 
+**How to remove npm proxy**
+
+`npm config rm proxy`
+`npm config rm https-proxy`
+
+Reference : http://jonathanblog2000.blogspot.sg/2013/11/set-and-reset-proxy-for-git-and-npm.html
+
 Installing karma with jasmine and angular
 
 **Install AngularJS**
